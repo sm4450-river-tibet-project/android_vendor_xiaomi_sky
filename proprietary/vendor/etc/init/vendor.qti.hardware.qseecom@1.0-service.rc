@@ -12,3 +12,4 @@ service qseecom-service /system/bin/sh -c "exec /vendor/bin/hw/vendor.qti.hardwa
     class hal
     user system
     group system drmrpc
+    seclabel u:r:tee:s0

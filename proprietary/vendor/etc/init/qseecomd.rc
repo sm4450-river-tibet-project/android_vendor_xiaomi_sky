@@ -10,3 +10,4 @@ service vendor.qseecomd /system/bin/sh -c "exec /vendor/bin/qseecomd >/dev/kmsg 
     class core
     user root
     group root drmrpc
+    seclabel u:r:tee:s0
