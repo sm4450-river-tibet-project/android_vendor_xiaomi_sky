@@ -1,15 +1,1 @@
-#
-# Copyright (c) 2019 Qualcomm Technologies, Inc.
-# All Rights Reserved.
-# Confidential and Proprietary - Qualcomm Technologies, Inc.
-#
-#
-
-on init
-    start qseecom-service
-
-service qseecom-service /system/bin/sh -c "exec /vendor/bin/hw/vendor.qti.hardware.qseecom@1.0-service >/dev/kmsg 2>&1"
-    class hal
-    user system
-    group system drmrpc
-    seclabel u:r:tee:s0
+# TEMP HACK: disabled (unencrypted /data, skip TEE)

@@ -1,13 +1,1 @@
-# Copyright (c) 2019 Qualcomm Technologies, Inc.
-# All Rights Reserved.
-# Confidential and Proprietary - Qualcomm Technologies, Inc.
-
-on init
-    start vendor.qseecomd
-
-service vendor.qseecomd /system/bin/sh -c "exec /vendor/bin/qseecomd >/dev/kmsg 2>&1"
-    socket notify-topology stream 660 system drmrpc
-    class core
-    user root
-    group root drmrpc
-    seclabel u:r:tee:s0
+# TEMP HACK: disabled (unencrypted /data, skip TEE)
