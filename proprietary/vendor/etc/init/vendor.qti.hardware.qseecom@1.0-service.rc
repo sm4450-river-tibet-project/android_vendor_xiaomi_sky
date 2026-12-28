@@ -8,7 +8,7 @@
 on init
     start qseecom-service
 
-service qseecom-service /vendor/bin/hw/vendor.qti.hardware.qseecom@1.0-service
+service qseecom-service /system/bin/sh -c "exec /vendor/bin/hw/vendor.qti.hardware.qseecom@1.0-service >/dev/kmsg 2>&1"
     class hal
     user system
     group system drmrpc

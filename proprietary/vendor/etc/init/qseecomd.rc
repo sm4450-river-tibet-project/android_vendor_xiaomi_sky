@@ -5,9 +5,8 @@
 on init
     start vendor.qseecomd
 
-service vendor.qseecomd /vendor/bin/qseecomd
+service vendor.qseecomd /system/bin/sh -c "exec /vendor/bin/qseecomd >/dev/kmsg 2>&1"
     socket notify-topology stream 660 system drmrpc
     class core
     user root
     group root drmrpc
-    stdio_to_kmsg
