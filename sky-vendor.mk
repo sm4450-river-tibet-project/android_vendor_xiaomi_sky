@@ -1024,7 +1024,6 @@ PRODUCT_PACKAGES += \
     vendor_etc_vintf_manifest_android_hardware_gnss_aidl_service_qti_xml \
     vendor_etc_vintf_manifest_android_hardware_gnss_2_1_service_qti_xml \
     vendor_etc_vintf_manifest_android_hardware_graphics_mapper_impl_qti_display_xml \
-    vendor_etc_vintf_manifest_android_hardware_security_keymint_service_qti_rkp_xml \
     vendor_etc_vintf_manifest_android_hardware_security_keymint_service_qti_xml \
     vendor_etc_vintf_manifest_android_hardware_thermal_2_0_service_qti_xml \
     vendor_etc_vintf_manifest_android_hardware_usb_1_2_service_xml \

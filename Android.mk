@@ -11241,17 +11241,6 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_etc_vintf_manifest_android_hardware_security_keymint_service_qti_rkp_xml
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/android.hardware.security.keymint-service-qti-rkp.xml
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/vintf/manifest
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := android.hardware.security.keymint-service-qti-rkp.xml
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_etc_vintf_manifest_android_hardware_security_keymint_service_qti_xml
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/android.hardware.security.keymint-service-qti.xml

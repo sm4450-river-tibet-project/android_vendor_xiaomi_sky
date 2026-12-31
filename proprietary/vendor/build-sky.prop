@@ -1,7 +1,6 @@
 # Curated from the stock vendor build.prop by generate-blobs.py.
 # Keys the platform generates are excluded: they must not conflict.
 ro.vndk.version=32
-ro.minui.pixel_format=RGBX_8888
 persist.vendor.tcpdump.enable=true
 persist.vendor.cnss_diag.enable=true
 ro.apex.updatable=true
