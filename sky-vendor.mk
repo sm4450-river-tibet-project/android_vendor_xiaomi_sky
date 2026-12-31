@@ -2875,6 +2875,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libsdmextension_so \
     vendor_lib64_libsdmutils_so \
     vendor_lib64_libsdsprpc_so \
+    vendor_lib64_libseclog_so \
     vendor_lib64_libsecureui_svcsock_so \
     vendor_lib64_libsensor_cal_2_0_so \
     vendor_lib64_libsensorcal_so \
