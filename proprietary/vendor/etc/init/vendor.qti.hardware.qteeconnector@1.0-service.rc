@@ -5,6 +5,7 @@
 #
 
 service qteeconnector-hal-1-0 /vendor/bin/hw/vendor.qti.hardware.qteeconnector@1.0-service
+    stdio_to_kmsg
     class early_hal
     user system
     group system

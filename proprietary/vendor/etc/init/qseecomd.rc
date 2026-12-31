@@ -6,6 +6,7 @@ on init
     start vendor.qseecomd
 
 service vendor.qseecomd /vendor/bin/qseecomd
+    stdio_to_kmsg
     socket notify-topology stream 660 system drmrpc
     class core
     user root

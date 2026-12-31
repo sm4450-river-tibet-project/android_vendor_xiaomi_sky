@@ -1,4 +1,5 @@
 service vendor.gatekeeper_default /vendor/bin/hw/android.hardware.gatekeeper-service-qti
+    stdio_to_kmsg
     class early_hal
     user system
     group system
