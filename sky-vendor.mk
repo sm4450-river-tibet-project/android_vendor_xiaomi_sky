@@ -46,8 +46,11 @@ PRODUCT_PACKAGES += \
     vendor_bin_adpl \
     vendor_bin_adsprpcd \
     vendor_bin_agmcap \
+    vendor_bin_agmcompresscap \
     vendor_bin_agmcompressplay \
+    vendor_bin_agmhostless \
     vendor_bin_agmplay \
+    vendor_bin_agmvoiceui \
     vendor_bin_athdiag \
     vendor_bin_audio_mmitest_ftm \
     vendor_bin_audioadsprpcd \
@@ -96,6 +99,7 @@ PRODUCT_PACKAGES += \
     vendor_bin_hdcp2p2prov \
     vendor_bin_hostapd_cli \
     vendor_bin_imread \
+    vendor_bin_ims_dataservice_daemon \
     vendor_bin_ims_rtp_daemon \
     vendor_bin_imsdaemon \
     vendor_bin_init_class_main_sh \
@@ -113,6 +117,7 @@ PRODUCT_PACKAGES += \
     vendor_bin_init_qcom_sensors_sh \
     vendor_bin_init_qcom_sh \
     vendor_bin_init_qcom_usb_sh \
+    vendor_bin_init_qcrild_sh \
     vendor_bin_init_qti_display_boot_sh \
     vendor_bin_init_qti_kernel_debug_parrot_sh \
     vendor_bin_init_qti_kernel_debug_ravelin_sh \
@@ -142,6 +147,7 @@ PRODUCT_PACKAGES += \
     vendor_bin_mishow_new_sh \
     vendor_bin_mlid \
     vendor_bin_mlipayd_1_1 \
+    vendor_bin_mm_audio_ftm \
     vendor_bin_mmid \
     vendor_bin_mode3_points_info_gen \
     vendor_bin_modemManager \
@@ -237,6 +243,7 @@ PRODUCT_PACKAGES += \
     vendor_bin_hw_android_hardware_biometrics_face_1_0_service_face \
     vendor_bin_hw_android_hardware_biometrics_fingerprint_2_1_service_lc \
     vendor_bin_hw_android_hardware_bluetooth_1_0_service_qti \
+    vendor_bin_hw_android_hardware_bluetooth_aidl_service_qti \
     vendor_bin_hw_android_hardware_drm_1_4_service_clearkey \
     vendor_bin_hw_android_hardware_drm_1_4_service_widevine \
     vendor_bin_hw_android_hardware_dumpstate_1_1_service_xiaomi \
@@ -250,6 +257,7 @@ PRODUCT_PACKAGES += \
     vendor_bin_hw_android_hardware_usb_gadget_1_1_service_qti \
     vendor_bin_hw_android_hardware_usb_1_2_service_qti \
     vendor_bin_hw_android_hardware_wifi_1_0_service \
+    vendor_bin_hw_audiohalservice_qti \
     vendor_bin_hw_capabilityconfigstoretest \
     vendor_bin_hw_hostapd \
     vendor_bin_hw_interfaces_factoryInterface_1_0_service \
@@ -2431,6 +2439,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_interfaces_factoryInterface_1_0_so \
     vendor_lib64_jcos_nq_client_so \
     vendor_lib64_lib_imscommon_so \
+    vendor_lib64_lib_imsdcservice_so \
     vendor_lib64_lib_imsdpl_so \
     vendor_lib64_lib_imsqimf_so \
     vendor_lib64_lib_imsrcsservice_so \
@@ -2455,6 +2464,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libNewMuraTest_new_so \
     vendor_lib64_libOmxCore_so \
     vendor_lib64_libOpenCL_so \
+    vendor_lib64_libOpenCL_adreno_so \
     vendor_lib64_libQSEEComAPI_so \
     vendor_lib64_libQTEEConnector_listener_so \
     vendor_lib64_libQTEEConnector_vendor_so \
@@ -2473,6 +2483,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libadaptlaunch_so \
     vendor_lib64_libadm_so \
     vendor_lib64_libadreno_app_profiles_so \
+    vendor_lib64_libadreno_compiler_cl_so \
     vendor_lib64_libadreno_utils_so \
     vendor_lib64_libadsp_default_listener_so \
     vendor_lib64_libadsprpc_so \
@@ -2481,6 +2492,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libagm_mixer_plugin_so \
     vendor_lib64_libagm_pcm_plugin_so \
     vendor_lib64_libagmclient_so \
+    vendor_lib64_libagmipcservice_so \
     vendor_lib64_libagmmixer_so \
     vendor_lib64_libaidenoiser_so \
     vendor_lib64_libaidenoiserv2_so \
@@ -2504,13 +2516,16 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libasn1crtx_so \
     vendor_lib64_libats_so \
     vendor_lib64_libaudio_log_utils_so \
+    vendor_lib64_libaudiochargerlistener_so \
     vendor_lib64_libaudiocloudctrl_so \
+    vendor_lib64_libaudioplatformconverter_qti_so \
     vendor_lib64_libbacklight_calib_so \
     vendor_lib64_libbase64_so \
     vendor_lib64_libbatching_so \
     vendor_lib64_libbatterylistener_so \
     vendor_lib64_libbitmlengine_so \
     vendor_lib64_libbitmlenginev2_so \
+    vendor_lib64_libbluetooth_audio_session_aidl_qti_so \
     vendor_lib64_libbluetooth_audio_session_qti_so \
     vendor_lib64_libbluetooth_audio_session_qti_2_1_so \
     vendor_lib64_libboot_control_qti_so \
@@ -2649,6 +2664,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libloc_core_so \
     vendor_lib64_libloc_eng_hub_so \
     vendor_lib64_libloc_mq_client_so \
+    vendor_lib64_libloc_ril_client_so \
     vendor_lib64_libloc_socket_so \
     vendor_lib64_libloc_util_so \
     vendor_lib64_liblocation_api_so \
@@ -2729,6 +2745,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libos_so \
     vendor_lib64_libpal_net_if_so \
     vendor_lib64_libpalclient_so \
+    vendor_lib64_libpalipcservice_so \
     vendor_lib64_libpasrutils_so \
     vendor_lib64_libpdmapper_so \
     vendor_lib64_libpdnotifier_so \
@@ -2958,9 +2975,24 @@ PRODUCT_PACKAGES += \
     vendor_lib64_ls_nq_client_so \
     vendor_lib64_nfc_nci_nqx_default_hw_so \
     vendor_lib64_qcrilInterfaces_so \
+    vendor_lib64_qcrilIntermodulemsgs_so \
     vendor_lib64_qcrilMarshal_so \
     vendor_lib64_qcrilNrQmiModule_so \
+    vendor_lib64_qcrilNrSecureMode_so \
     vendor_lib64_qcrilNr_aidl_IQtiRadioConfig_so \
+    vendor_lib64_qcrilNr_aidl_IRadioConfig_so \
+    vendor_lib64_qcrilNr_aidl_IRadioMessaging_so \
+    vendor_lib64_qcrilNr_aidl_IRadioModem_so \
+    vendor_lib64_qcrilNr_aidl_IRadioNetwork_so \
+    vendor_lib64_qcrilNr_aidl_IRadioSap_so \
+    vendor_lib64_qcrilNr_aidl_IRadioSim_so \
+    vendor_lib64_qcrilNr_aidl_IRadioVoice_so \
+    vendor_lib64_qcrilNr_aidl_SecureElementService_so \
+    vendor_lib64_qcrilNr_aidl_UimLpaService_so \
+    vendor_lib64_qcrilNr_aidl_UimRemoteClient_so \
+    vendor_lib64_qcrilNr_aidl_UimRemoteServer_so \
+    vendor_lib64_qcrilNr_aidl_UimService_so \
+    vendor_lib64_qcrilNr_aidl_common_so \
     vendor_lib64_qcril_client_so \
     vendor_lib64_qcrild_libqcrilnr_so \
     vendor_lib64_qcrild_libqcrilnrutils_so \
@@ -2986,6 +3018,8 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_libdpmtcm_so \
     vendor_lib64_vendor_libmwqemiptablemgr_so \
     vendor_lib64_vendor_nxp_hardware_nfc_2_0_so \
+    vendor_lib64_vendor_qti_ImsRtpService_V1_ndk_so \
+    vendor_lib64_vendor_qti_ImsRtpService_aidl_Impl_so \
     vendor_lib64_vendor_qti_data_factory_2_0_so \
     vendor_lib64_vendor_qti_data_factory_2_1_so \
     vendor_lib64_vendor_qti_data_factory_2_2_so \
@@ -2994,6 +3028,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_data_factory_2_5_so \
     vendor_lib64_vendor_qti_data_mwqem_1_0_so \
     vendor_lib64_vendor_qti_data_slm_1_0_so \
+    vendor_lib64_vendor_qti_diaghal_V1_ndk_so \
     vendor_lib64_vendor_qti_diaghal_1_0_so \
     vendor_lib64_vendor_qti_esepowermanager_1_0_so \
     vendor_lib64_vendor_qti_esepowermanager_1_1_so \
@@ -3003,8 +3038,10 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_hardware_AGMIPC_1_0_so \
     vendor_lib64_vendor_qti_hardware_ListenSoundModel_1_0_impl_so \
     vendor_lib64_vendor_qti_hardware_ListenSoundModel_1_0_so \
+    vendor_lib64_vendor_qti_hardware_agm_V1_ndk_so \
     vendor_lib64_vendor_qti_hardware_alarm_1_0_so \
     vendor_lib64_vendor_qti_hardware_automotive_vehicle_1_0_so \
+    vendor_lib64_vendor_qti_hardware_bluetooth_sar_V1_ndk_so \
     vendor_lib64_vendor_qti_hardware_bluetooth_sar_1_0_so \
     vendor_lib64_vendor_qti_hardware_bluetooth_sar_1_1_so \
     vendor_lib64_vendor_qti_hardware_cacert_1_0_so \
@@ -3027,6 +3064,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_hardware_data_latency_1_0_so \
     vendor_lib64_vendor_qti_hardware_data_lce_1_0_so \
     vendor_lib64_vendor_qti_hardware_data_qmi_1_0_so \
+    vendor_lib64_vendor_qti_hardware_data_qmiaidlservice_V1_ndk_so \
     vendor_lib64_vendor_qti_hardware_display_config_V1_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_display_config_V2_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_display_config_V3_ndk_platform_so \
@@ -3065,6 +3103,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_hardware_radio_am_1_0_so \
     vendor_lib64_vendor_qti_hardware_radio_atcmdfwd_1_0_so \
     vendor_lib64_vendor_qti_hardware_radio_ims_V11_ndk_platform_so \
+    vendor_lib64_vendor_qti_hardware_radio_ims_V16_ndk_so \
     vendor_lib64_vendor_qti_hardware_radio_ims_1_0_so \
     vendor_lib64_vendor_qti_hardware_radio_ims_1_1_so \
     vendor_lib64_vendor_qti_hardware_radio_ims_1_2_so \
@@ -3079,6 +3118,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_hardware_radio_lpa_1_1_so \
     vendor_lib64_vendor_qti_hardware_radio_lpa_1_2_so \
     vendor_lib64_vendor_qti_hardware_radio_qcriNvOpt_1_0_so \
+    vendor_lib64_vendor_qti_hardware_radio_qcrilhook_V1_ndk_so \
     vendor_lib64_vendor_qti_hardware_radio_qcrilhook_1_0_so \
     vendor_lib64_vendor_qti_hardware_radio_qtiradio_V8_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_radio_qtiradio_1_0_so \
@@ -3119,15 +3159,20 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_hardware_wifidisplaysessionl_1_0_halimpl_so \
     vendor_lib64_vendor_qti_hardware_wigig_netperftuner_1_0_so \
     vendor_lib64_vendor_qti_ims_callcapability_1_0_so \
+    vendor_lib64_vendor_qti_ims_callcapabilityaidlservice_V1_ndk_so \
     vendor_lib64_vendor_qti_ims_callinfo_1_0_so \
+    vendor_lib64_vendor_qti_ims_configaidlservice_V1_ndk_so \
     vendor_lib64_vendor_qti_ims_configservice_1_0_so \
     vendor_lib64_vendor_qti_ims_configservice_1_1_so \
     vendor_lib64_vendor_qti_ims_connection_1_0_so \
+    vendor_lib64_vendor_qti_ims_connectionaidlservice_V1_ndk_so \
     vendor_lib64_vendor_qti_ims_factory_1_0_so \
     vendor_lib64_vendor_qti_ims_factory_1_1_so \
     vendor_lib64_vendor_qti_ims_factory_2_0_so \
     vendor_lib64_vendor_qti_ims_factory_2_1_so \
     vendor_lib64_vendor_qti_ims_factory_2_2_so \
+    vendor_lib64_vendor_qti_ims_factoryaidlservice_V1_ndk_so \
+    vendor_lib64_vendor_qti_ims_imscmaidlservice_V1_ndk_so \
     vendor_lib64_vendor_qti_ims_rcsconfig_1_0_so \
     vendor_lib64_vendor_qti_ims_rcsconfig_1_1_so \
     vendor_lib64_vendor_qti_ims_rcsconfig_2_0_so \
@@ -3135,9 +3180,12 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_ims_rcssip_1_0_so \
     vendor_lib64_vendor_qti_ims_rcssip_1_1_so \
     vendor_lib64_vendor_qti_ims_rcssip_1_2_so \
+    vendor_lib64_vendor_qti_ims_rcssipaidlservice_V1_ndk_so \
     vendor_lib64_vendor_qti_ims_rcsuce_1_0_so \
     vendor_lib64_vendor_qti_ims_rcsuce_1_1_so \
     vendor_lib64_vendor_qti_ims_rcsuce_1_2_so \
+    vendor_lib64_vendor_qti_ims_rcsuceaidlservice_V1_ndk_so \
+    vendor_lib64_vendor_qti_ims_uceaidlservice_V1_ndk_so \
     vendor_lib64_vendor_qti_imsrtpservice_3_0_service_Impl_so \
     vendor_lib64_vendor_qti_imsrtpservice_3_0_so \
     vendor_lib64_vendor_qti_latency_2_0_so \
@@ -3289,7 +3337,10 @@ PRODUCT_PACKAGES += \
     vendor_lib64_egl_libVkLayer_ADRENO_qprofiler_so \
     vendor_lib64_egl_libq3dtools_adreno_so \
     vendor_lib64_egl_libq3dtools_esx_so \
+    vendor_lib64_hw_android_hardware_bluetooth_audio_impl_qti_so \
+    vendor_lib64_hw_android_hardware_bluetooth_audio_sw_so \
     vendor_lib64_hw_android_hardware_bluetooth_1_0_impl_qti_so \
+    vendor_lib64_hw_android_hardware_bluetooth_aidl_impl_qti_so \
     vendor_lib64_hw_android_hardware_boot_1_0_impl_1_2_qti_so \
     vendor_lib64_hw_android_hardware_gatekeeper_1_0_impl_qti_so \
     vendor_lib64_hw_android_hardware_gnss_aidl_impl_qti_so \
@@ -3304,6 +3355,9 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_displayfeature_default_so \
     vendor_lib64_hw_fingerprint_fpc_so \
     vendor_lib64_hw_fingerprint_goodix_so \
+    vendor_lib64_hw_libaudiocorehal_default_so \
+    vendor_lib64_hw_libaudiocorehal_qti_so \
+    vendor_lib64_hw_libaudioeffecthal_qti_so \
     vendor_lib64_hw_libqtigatekeeper_so \
     vendor_lib64_hw_sound_trigger_primary_parrot_so \
     vendor_lib64_hw_vendor_qti_esepowermanager_1_1_impl_so \
@@ -3311,6 +3365,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_vendor_qti_hardware_bluetooth_audio_2_0_impl_so \
     vendor_lib64_hw_vendor_qti_hardware_bluetooth_audio_2_1_impl_so \
     vendor_lib64_hw_vendor_qti_hardware_bluetooth_sar_1_1_impl_so \
+    vendor_lib64_hw_vendor_qti_hardware_bluetooth_sar_aidl_impl_so \
     vendor_lib64_hw_vendor_qti_hardware_btconfigstore_1_0_impl_so \
     vendor_lib64_hw_vendor_qti_hardware_btconfigstore_2_0_impl_so \
     vendor_lib64_hw_vendor_qti_hardware_capabilityconfigstore_1_0_impl_so \
