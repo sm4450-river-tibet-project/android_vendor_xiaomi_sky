@@ -2617,12 +2617,12 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_bin_hw_android_hardware_gatekeeper_1_0_service_qti
+LOCAL_MODULE := vendor_bin_hw_android_hardware_gatekeeper_service_qti
 LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti
+LOCAL_SRC_FILES := proprietary/vendor/bin/hw/android.hardware.gatekeeper-service-qti
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/bin/hw
 LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := android.hardware.gatekeeper@1.0-service-qti
+LOCAL_MODULE_STEM := android.hardware.gatekeeper-service-qti
 LOCAL_MODULE_CLASS := EXECUTABLES
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -2645,28 +2645,6 @@ LOCAL_SRC_FILES := proprietary/vendor/bin/hw/android.hardware.ir@1.0-service
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/bin/hw
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := android.hardware.ir@1.0-service
-LOCAL_MODULE_CLASS := EXECUTABLES
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_bin_hw_android_hardware_keymaster_4_0_service_qti
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/bin/hw/android.hardware.keymaster@4.0-service-qti
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/bin/hw
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := android.hardware.keymaster@4.0-service-qti
-LOCAL_MODULE_CLASS := EXECUTABLES
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_bin_hw_android_hardware_keymaster_4_1_service_qti
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/bin/hw/android.hardware.keymaster@4.1-service-qti
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/bin/hw
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := android.hardware.keymaster@4.1-service-qti
 LOCAL_MODULE_CLASS := EXECUTABLES
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -7006,12 +6984,12 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_etc_init_android_hardware_gatekeeper_1_0_service_qti_rc
+LOCAL_MODULE := vendor_etc_init_android_hardware_gatekeeper_service_qti_rc
 LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc
+LOCAL_SRC_FILES := proprietary/vendor/etc/init/android.hardware.gatekeeper-service-qti.rc
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/init
 LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := android.hardware.gatekeeper@1.0-service-qti.rc
+LOCAL_MODULE_STEM := android.hardware.gatekeeper-service-qti.rc
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -7023,17 +7001,6 @@ LOCAL_SRC_FILES := proprietary/vendor/etc/init/android.hardware.gnss-aidl-servic
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/init
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := android.hardware.gnss-aidl-service-qti.rc
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_etc_init_android_hardware_keymaster_4_1_service_qti_rc
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/etc/init/android.hardware.keymaster@4.1-service-qti.rc
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/init
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := android.hardware.keymaster@4.1-service-qti.rc
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -11285,6 +11252,17 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_vintf_manifest_android_hardware_security_keymint_service_qti_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/android.hardware.security.keymint-service-qti.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/vintf/manifest
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := android.hardware.security.keymint-service-qti.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_etc_vintf_manifest_android_hardware_thermal_2_0_service_qti_xml
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/android.hardware.thermal@2.0-service.qti.xml
@@ -11588,6 +11566,28 @@ LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.pow
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/vintf/manifest
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := vendor.qti.hardware.power.powermodule.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_vintf_manifest_vendor_qti_hardware_qseecom_1_0_service_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.qseecom@1.0-service.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/vintf/manifest
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := vendor.qti.hardware.qseecom@1.0-service.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_vintf_manifest_vendor_qti_hardware_qteeconnector_1_0_service_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.qteeconnector@1.0-service.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/vintf/manifest
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := vendor.qti.hardware.qteeconnector@1.0-service.xml
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -35382,12 +35382,36 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_qseecom_V1_ndk_so
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.qseecom-V1-ndk.so
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := vendor.qti.hardware.qseecom-V1-ndk
+LOCAL_MODULE_SUFFIX := .so
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_qseecom_1_0_so
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.qseecom@1.0.so
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := vendor.qti.hardware.qseecom@1.0
+LOCAL_MODULE_SUFFIX := .so
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_qteeconnector_V1_ndk_so
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.qteeconnector-V1-ndk.so
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := vendor.qti.hardware.qteeconnector-V1-ndk
 LOCAL_MODULE_SUFFIX := .so
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 LOCAL_CHECK_ELF_FILES := false
@@ -38276,6 +38300,18 @@ LOCAL_SRC_FILES := proprietary/vendor/lib64/hw/fingerprint.goodix.so
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64/hw
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := fingerprint.goodix
+LOCAL_MODULE_SUFFIX := .so
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_lib64_hw_libqtigatekeeper_so
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/lib64/hw/libqtigatekeeper.so
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64/hw
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := libqtigatekeeper
 LOCAL_MODULE_SUFFIX := .so
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 LOCAL_CHECK_ELF_FILES := false

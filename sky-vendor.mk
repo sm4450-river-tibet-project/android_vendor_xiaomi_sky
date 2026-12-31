@@ -240,11 +240,9 @@ PRODUCT_PACKAGES += \
     vendor_bin_hw_android_hardware_drm_1_4_service_clearkey \
     vendor_bin_hw_android_hardware_drm_1_4_service_widevine \
     vendor_bin_hw_android_hardware_dumpstate_1_1_service_xiaomi \
-    vendor_bin_hw_android_hardware_gatekeeper_1_0_service_qti \
+    vendor_bin_hw_android_hardware_gatekeeper_service_qti \
     vendor_bin_hw_android_hardware_gnss_aidl_service_qti \
     vendor_bin_hw_android_hardware_ir_1_0_service \
-    vendor_bin_hw_android_hardware_keymaster_4_0_service_qti \
-    vendor_bin_hw_android_hardware_keymaster_4_1_service_qti \
     vendor_bin_hw_android_hardware_media_omx_1_0_service \
     vendor_bin_hw_android_hardware_power_service \
     vendor_bin_hw_android_hardware_security_keymint_service_qti \
@@ -639,9 +637,8 @@ PRODUCT_PACKAGES += \
     vendor_etc_init_android_hardware_drm_1_1_service_wfdhdcp_rc \
     vendor_etc_init_android_hardware_drm_1_4_service_clearkey_rc \
     vendor_etc_init_android_hardware_drm_1_4_service_widevine_rc \
-    vendor_etc_init_android_hardware_gatekeeper_1_0_service_qti_rc \
+    vendor_etc_init_android_hardware_gatekeeper_service_qti_rc \
     vendor_etc_init_android_hardware_gnss_aidl_service_qti_rc \
-    vendor_etc_init_android_hardware_keymaster_4_1_service_qti_rc \
     vendor_etc_init_android_hardware_media_omx_1_0_service_rc \
     vendor_etc_init_android_hardware_power_service_rc \
     vendor_etc_init_android_hardware_security_keymint_service_qti_rc \
@@ -1021,11 +1018,14 @@ PRODUCT_PACKAGES += \
     vendor_etc_ssg_ta_config_json \
     vendor_etc_ssg_tz_whitelist_json \
     vendor_etc_stability_std_mp3 \
+    vendor_etc_vintf_manifest_parrot_xml \
+    vendor_etc_vintf_manifest_ravelin_xml \
     vendor_etc_vintf_manifest_android_hardware_dumpstate_1_1_service_xiaomi_xml \
     vendor_etc_vintf_manifest_android_hardware_gnss_aidl_service_qti_xml \
     vendor_etc_vintf_manifest_android_hardware_gnss_2_1_service_qti_xml \
     vendor_etc_vintf_manifest_android_hardware_graphics_mapper_impl_qti_display_xml \
     vendor_etc_vintf_manifest_android_hardware_security_keymint_service_qti_rkp_xml \
+    vendor_etc_vintf_manifest_android_hardware_security_keymint_service_qti_xml \
     vendor_etc_vintf_manifest_android_hardware_thermal_2_0_service_qti_xml \
     vendor_etc_vintf_manifest_android_hardware_usb_1_2_service_xml \
     vendor_etc_vintf_manifest_android_hardware_wifi_1_0_service_xml \
@@ -1054,6 +1054,8 @@ PRODUCT_PACKAGES += \
     vendor_etc_vintf_manifest_vendor_qti_hardware_limits_service_xml \
     vendor_etc_vintf_manifest_vendor_qti_hardware_perf_xml \
     vendor_etc_vintf_manifest_vendor_qti_hardware_power_powermodule_xml \
+    vendor_etc_vintf_manifest_vendor_qti_hardware_qseecom_1_0_service_xml \
+    vendor_etc_vintf_manifest_vendor_qti_hardware_qteeconnector_1_0_service_xml \
     vendor_etc_vintf_manifest_vendor_qti_hardware_radio_ims_xml \
     vendor_etc_vintf_manifest_vendor_qti_hardware_radio_qtiradioconfig_xml \
     vendor_etc_vintf_manifest_vendor_qti_hardware_servicetracker_1_2_service_xml \
@@ -3053,7 +3055,9 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_hardware_qccvndhal_1_0_halimpl_so \
     vendor_lib64_vendor_qti_hardware_qccvndhal_1_0_so \
     vendor_lib64_vendor_qti_hardware_qdutils_disp_1_0_so \
+    vendor_lib64_vendor_qti_hardware_qseecom_V1_ndk_so \
     vendor_lib64_vendor_qti_hardware_qseecom_1_0_so \
+    vendor_lib64_vendor_qti_hardware_qteeconnector_V1_ndk_so \
     vendor_lib64_vendor_qti_hardware_qteeconnector_1_0_so \
     vendor_lib64_vendor_qti_hardware_radio_am_1_0_so \
     vendor_lib64_vendor_qti_hardware_radio_atcmdfwd_1_0_so \
@@ -3297,6 +3301,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_displayfeature_default_so \
     vendor_lib64_hw_fingerprint_fpc_so \
     vendor_lib64_hw_fingerprint_goodix_so \
+    vendor_lib64_hw_libqtigatekeeper_so \
     vendor_lib64_hw_sound_trigger_primary_parrot_so \
     vendor_lib64_hw_vendor_qti_esepowermanager_1_1_impl_so \
     vendor_lib64_hw_vendor_qti_hardware_alarm_1_0_impl_so \
