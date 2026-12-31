@@ -290,3 +290,5 @@ sys.haptic.unblockWhenCamera=true
 persist.vendor.nfc.factory.fwstatus=unknown
 ro.vendor.nfc.repair=1
 persist.vendor.tracking.dfs=true
+# Hand-pinned properties that must survive regeneration
+ro.minui.pixel_format=RGBX_8888

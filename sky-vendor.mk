@@ -2886,6 +2886,10 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libsoc_helper_so \
     vendor_lib64_libsoc_helper_jni_so \
     vendor_lib64_libspcom_so \
+    vendor_lib64_libspukeymint_so \
+    vendor_lib64_libspukeymintdeviceutils_so \
+    vendor_lib64_libspukeymintprovision_so \
+    vendor_lib64_libspukeymintutils_so \
     vendor_lib64_libssc_so \
     vendor_lib64_libssc_default_listener_so \
     vendor_lib64_libssccalapi_2_0_so \

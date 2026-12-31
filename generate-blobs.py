@@ -380,6 +380,9 @@ def curate_vendor_prop():
         f.write("# Curated from the stock vendor build.prop by generate-blobs.py.\n")
         f.write("# Keys the platform generates are excluded: they must not conflict.\n")
         f.write("\n".join(kept) + "\n")
+    with open(out, "a") as f:
+        f.write("# Hand-pinned properties that must survive regeneration\n")
+        f.write("ro.minui.pixel_format=RGBX_8888\n")
     return out, "kept %d, dropped %d" % (len(kept), dropped)
 
 
