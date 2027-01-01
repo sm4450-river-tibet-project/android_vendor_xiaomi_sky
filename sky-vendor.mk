@@ -2449,6 +2449,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_lib_rtpcommon_so \
     vendor_lib64_lib_rtpcore_so \
     vendor_lib64_lib_rtpsl_so \
+    vendor_lib64_libATFWD_so \
     vendor_lib64_libAlacSwDec_so \
     vendor_lib64_libApeSwDec_so \
     vendor_lib64_libCB_so \
