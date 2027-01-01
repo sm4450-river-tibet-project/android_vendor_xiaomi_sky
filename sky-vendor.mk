@@ -2461,6 +2461,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libGPreqcancel_so \
     vendor_lib64_libGPreqcancel_svc_so \
     vendor_lib64_libMNN_so \
+    vendor_lib64_libMiDispDevManager_so \
     vendor_lib64_libNewMuraTest_new_so \
     vendor_lib64_libOmxCore_so \
     vendor_lib64_libOpenCL_so \
@@ -2564,6 +2565,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libcneapiclient_so \
     vendor_lib64_libcneoplookup_so \
     vendor_lib64_libcneqmiutils_so \
+    vendor_lib64_libcolortempmode_so \
     vendor_lib64_libcom_qti_chinodeutils_so \
     vendor_lib64_libcom_xiaomi_metadatautils_so \
     vendor_lib64_libcom_xiaomi_pluginutils_so \
@@ -2584,6 +2586,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libdisplayfeatureservice_so \
     vendor_lib64_libdisplayqos_so \
     vendor_lib64_libdisplayskuutils_so \
+    vendor_lib64_libdither_so \
     vendor_lib64_libdpmqmihal_so \
     vendor_lib64_libdpps_so \
     vendor_lib64_libdrmfs_so \
@@ -2598,11 +2601,14 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libengineplugin_so \
     vendor_lib64_libesesbprovision_so \
     vendor_lib64_libeva_so \
+    vendor_lib64_libeyecare_so \
     vendor_lib64_libfastcrc_so \
     vendor_lib64_libfastcvdsp_stub_so \
     vendor_lib64_libfastcvopt_so \
     vendor_lib64_libfilefinder_so \
+    vendor_lib64_libflatmode_so \
     vendor_lib64_libfmpal_so \
+    vendor_lib64_libfpsmonitor_so \
     vendor_lib64_libgame_enhance_so \
     vendor_lib64_libgarden_so \
     vendor_lib64_libgarden_haltests_e2e_so \
@@ -2628,7 +2634,9 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libhdr_backlight_adapter_so \
     vendor_lib64_libhdr_stub_so \
     vendor_lib64_libhdr_tm_so \
+    vendor_lib64_libhdrmode_so \
     vendor_lib64_libhistogram_so \
+    vendor_lib64_libhistprocess_so \
     vendor_lib64_libhme_so \
     vendor_lib64_libidl_so \
     vendor_lib64_libimp_so \
@@ -2678,6 +2686,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_liblqe_so \
     vendor_lib64_liblx_ar_util_so \
     vendor_lib64_liblx_osal_so \
+    vendor_lib64_libmapperutils_so \
     vendor_lib64_libmasc_so \
     vendor_lib64_libmcs_so \
     vendor_lib64_libmctfengine_stub_so \
@@ -2690,6 +2699,11 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libmfGhostDetection_so \
     vendor_lib64_libmfec_so \
     vendor_lib64_libmfido_so \
+    vendor_lib64_libmi_stc_HW_modulate_so \
+    vendor_lib64_libmiBrightness_so \
+    vendor_lib64_libmiSensorCtrl_so \
+    vendor_lib64_libmiXmlParser_so \
+    vendor_lib64_libmi_dspp_so \
     vendor_lib64_libmialgo_ai_vision_so \
     vendor_lib64_libmialgo_aio_seg_so \
     vendor_lib64_libmialgo_sd_so \
@@ -2746,6 +2760,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libpal_net_if_so \
     vendor_lib64_libpalclient_so \
     vendor_lib64_libpalipcservice_so \
+    vendor_lib64_libpaperMode_so \
     vendor_lib64_libpasrutils_so \
     vendor_lib64_libpdmapper_so \
     vendor_lib64_libpdnotifier_so \
@@ -2753,6 +2768,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libperfgluelayer_so \
     vendor_lib64_libperfioctl_so \
     vendor_lib64_libperipheral_client_so \
+    vendor_lib64_libpichdralgo_so \
     vendor_lib64_libplatformconfig_so \
     vendor_lib64_libpowercallback_so \
     vendor_lib64_libpowercore_so \
@@ -2873,8 +2889,10 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libsdm_colormgr_algo_so \
     vendor_lib64_libsdm_disp_vndapis_so \
     vendor_lib64_libsdmcore_so \
+    vendor_lib64_libsdmdal_so \
     vendor_lib64_libsdmextension_so \
     vendor_lib64_libsdmutils_so \
+    vendor_lib64_libsdr2hdr_so \
     vendor_lib64_libsdsprpc_so \
     vendor_lib64_libseclog_so \
     vendor_lib64_libsecureui_svcsock_so \
@@ -2910,6 +2928,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libspukeymintdeviceutils_so \
     vendor_lib64_libspukeymintprovision_so \
     vendor_lib64_libspukeymintutils_so \
+    vendor_lib64_libsre_so \
     vendor_lib64_libssc_so \
     vendor_lib64_libssc_default_listener_so \
     vendor_lib64_libssccalapi_2_0_so \
@@ -2933,6 +2952,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libtida_1_2_so \
     vendor_lib64_libtime_genoff_so \
     vendor_lib64_libtinyxml2_1_so \
+    vendor_lib64_libtruetone_so \
     vendor_lib64_libtrustedapploader_so \
     vendor_lib64_libtzdrmgenprov_so \
     vendor_lib64_libubifocus_so \
@@ -2940,6 +2960,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libvendorscenariopoweroptfeature_so \
     vendor_lib64_libvibrator_so \
     vendor_lib64_libvideoml_so \
+    vendor_lib64_libvideomode_so \
     vendor_lib64_libvideooptfeature_so \
     vendor_lib64_libvideotxr_so \
     vendor_lib64_libvideoutils_so \
@@ -3068,6 +3089,8 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_hardware_data_lce_1_0_so \
     vendor_lib64_vendor_qti_hardware_data_qmi_1_0_so \
     vendor_lib64_vendor_qti_hardware_data_qmiaidlservice_V1_ndk_so \
+    vendor_lib64_vendor_qti_hardware_display_color_V1_ndk_so \
+    vendor_lib64_vendor_qti_hardware_display_composer3_V1_ndk_so \
     vendor_lib64_vendor_qti_hardware_display_config_V1_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_display_config_V2_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_display_config_V3_ndk_platform_so \
@@ -3076,6 +3099,8 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_hardware_display_config_V6_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_display_config_V7_ndk_so \
     vendor_lib64_vendor_qti_hardware_display_config_V7_ndk_platform_so \
+    vendor_lib64_vendor_qti_hardware_display_demura_V1_ndk_so \
+    vendor_lib64_vendor_qti_hardware_display_postproc_V1_ndk_so \
     vendor_lib64_vendor_qti_hardware_dpmservice_1_0_so \
     vendor_lib64_vendor_qti_hardware_dpmservice_1_1_so \
     vendor_lib64_vendor_qti_hardware_dsp_V1_ndk_so \
@@ -3207,6 +3232,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_voiceprint_1_0_so \
     vendor_lib64_vendor_xiaomi_hardware_cld_1_0_so \
     vendor_lib64_vendor_xiaomi_hardware_displayfeature_1_0_so \
+    vendor_lib64_vendor_xiaomi_hardware_displayfeature_aidl_V2_ndk_so \
     vendor_lib64_vendor_xiaomi_hardware_fingerprintextension_1_0_so \
     vendor_lib64_vendor_xiaomi_hardware_mfidoca_1_0_so \
     vendor_lib64_vendor_xiaomi_hardware_micharge_1_0_so \
@@ -3364,6 +3390,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_libaudiocorehal_qti_so \
     vendor_lib64_hw_libaudioeffecthal_qti_so \
     vendor_lib64_hw_libqtigatekeeper_so \
+    vendor_lib64_hw_mapper_qti_so \
     vendor_lib64_hw_sound_trigger_primary_parrot_so \
     vendor_lib64_hw_vendor_qti_esepowermanager_1_1_impl_so \
     vendor_lib64_hw_vendor_qti_hardware_alarm_1_0_impl_so \
