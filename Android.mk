@@ -35651,6 +35651,18 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_dsp_V1_ndk_so
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := vendor.qti.hardware.dsp-V1-ndk
+LOCAL_MODULE_SUFFIX := .so
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_dsp_1_0_so
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.dsp@1.0.so
