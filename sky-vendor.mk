@@ -2759,6 +2759,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libprekill_so \
     vendor_lib64_libprocomp_so \
     vendor_lib64_libpsmoptfeature_so \
+    vendor_lib64_libq_perflog_so \
     vendor_lib64_libqapesdk_so \
     vendor_lib64_libqc2audio_base_so \
     vendor_lib64_libqc2audio_basecodec_so \
@@ -2904,6 +2905,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libsoc_helper_so \
     vendor_lib64_libsoc_helper_jni_so \
     vendor_lib64_libspcom_so \
+    vendor_lib64_libspl_so \
     vendor_lib64_libspukeymint_so \
     vendor_lib64_libspukeymintdeviceutils_so \
     vendor_lib64_libspukeymintprovision_so \
@@ -3072,6 +3074,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_hardware_display_config_V4_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_display_config_V5_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_display_config_V6_ndk_platform_so \
+    vendor_lib64_vendor_qti_hardware_display_config_V7_ndk_so \
     vendor_lib64_vendor_qti_hardware_display_config_V7_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_dpmservice_1_0_so \
     vendor_lib64_vendor_qti_hardware_dpmservice_1_1_so \
