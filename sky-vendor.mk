@@ -2913,7 +2913,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libsn100u_fw_cn_so \
     vendor_lib64_libsn100u_fw_jp_so \
     vendor_lib64_libsn220u_fw_so \
-    vendor_lib64_libsnapdragoncolor_manager_so \
     vendor_lib64_libsnapdragoncolor_qdcm_so \
     vendor_lib64_libsndcardparser_so \
     vendor_lib64_libsns_api_so \
