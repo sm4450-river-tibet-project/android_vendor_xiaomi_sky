@@ -216,6 +216,7 @@ vendor/lib64/android.hardware.sensors@1.0.so
 vendor/lib64/android.hardware.sensors@2.0-ScopedWakelock.so
 vendor/lib64/android.hardware.sensors@2.0.so
 vendor/lib64/android.hardware.sensors@2.1.so
+vendor/lib64/android.hardware.soundtrigger3-V1-ndk.so
 vendor/lib64/android.hardware.soundtrigger@2.1.so
 vendor/lib64/android.hardware.soundtrigger@2.2.so
 vendor/lib64/android.hardware.soundtrigger@2.3.so
@@ -248,6 +249,7 @@ vendor/lib64/android.hidl.allocator@1.0.so
 vendor/lib64/android.hidl.memory.block@1.0.so
 vendor/lib64/android.media.audio.common.types-V2-ndk.so
 vendor/lib64/android.media.audio.common.types-V3-ndk.so
+vendor/lib64/android.media.soundtrigger.types-V1-ndk.so
 vendor/lib64/android.system.net.netd@1.0.so
 vendor/lib64/android.system.net.netd@1.1.so
 vendor/lib64/android.system.wifi.keystore@1.0.so

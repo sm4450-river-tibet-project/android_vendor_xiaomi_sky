@@ -239,7 +239,6 @@ PRODUCT_PACKAGES += \
     vendor_bin_xtra_daemon \
     vendor_bin_xtwifi_client \
     vendor_bin_xtwifi_inet_agent \
-    vendor_bin_hw_android_hardware_audio_service_64 \
     vendor_bin_hw_android_hardware_biometrics_face_1_0_service_face \
     vendor_bin_hw_android_hardware_biometrics_fingerprint_2_1_service_lc \
     vendor_bin_hw_android_hardware_bluetooth_1_0_service_qti \
@@ -405,6 +404,7 @@ PRODUCT_PACKAGES += \
     vendor_etc_sn100u_pnx_ndi_pnscr \
     vendor_etc_sn100u_pnx_pcv_pnscr \
     vendor_etc_sn100u_pnx_sst_pnscr \
+    vendor_etc_stub_audio_policy_configuration_xml \
     vendor_etc_telephony_packages_xml \
     vendor_etc_thermal_camera_global_conf \
     vendor_etc_thermal_camera_india_conf \
@@ -511,6 +511,8 @@ PRODUCT_PACKAGES += \
     vendor_etc_acdbdata_ravelin_qrd_cust_in_QRD_ravelin_in_workspaceFileXml_qwsp \
     vendor_etc_acdbdata_ravelin_qrd_cust_jp_QRD_ravelin_jp_acdb_cal_acdb \
     vendor_etc_acdbdata_ravelin_qrd_cust_jp_QRD_ravelin_jp_workspaceFileXml_qwsp \
+    vendor_etc_audio_audio_module_config_primary_xml \
+    vendor_etc_audio_vendor_audio_interfaces_xml \
     vendor_etc_audio_sku_parrot_audio_effects_conf \
     vendor_etc_audio_sku_parrot_audio_effects_xml \
     vendor_etc_audio_sku_parrot_audio_policy_configuration_xml \
@@ -524,12 +526,15 @@ PRODUCT_PACKAGES += \
     vendor_etc_audio_sku_parrot_resourcemanager_parrot_qrd_sku1_xml \
     vendor_etc_audio_sku_parrot_resourcemanager_upd_xml \
     vendor_etc_audio_sku_parrot_qssi_audio_policy_configuration_xml \
-    vendor_etc_audio_sku_ravelin_audio_effects_conf \
     vendor_etc_audio_sku_ravelin_audio_effects_xml \
+    vendor_etc_audio_sku_ravelin_audio_effects_config_xml \
+    vendor_etc_audio_sku_ravelin_audio_effects_config_stub_xml \
     vendor_etc_audio_sku_ravelin_audio_policy_configuration_xml \
     vendor_etc_audio_sku_ravelin_mixer_paths_ravelin_idp_xml \
+    vendor_etc_audio_sku_ravelin_mixer_paths_ravelin_idp_wsahac_xml \
     vendor_etc_audio_sku_ravelin_mixer_paths_ravelin_qrd_xml \
     vendor_etc_audio_sku_ravelin_resourcemanager_ravelin_idp_xml \
+    vendor_etc_audio_sku_ravelin_resourcemanager_ravelin_idp_wsahac_xml \
     vendor_etc_audio_sku_ravelin_resourcemanager_ravelin_qrd_xml \
     vendor_etc_audio_sku_ravelin_resourcemanager_upd_xml \
     vendor_etc_audio_sku_ravelin_qssi_audio_policy_configuration_xml \
@@ -644,7 +649,6 @@ PRODUCT_PACKAGES += \
     vendor_etc_hostapd_hostapd_accept \
     vendor_etc_hostapd_hostapd_deny \
     vendor_etc_hostapd_hostapd_default_conf \
-    vendor_etc_init_android_hardware_audio_service_64_rc \
     vendor_etc_init_android_hardware_biometrics_face_1_0_service_face_rc \
     vendor_etc_init_android_hardware_biometrics_fingerprint_2_1_service_lc_rc \
     vendor_etc_init_android_hardware_bluetooth_1_0_service_qti_rc \
@@ -660,6 +664,7 @@ PRODUCT_PACKAGES += \
     vendor_etc_init_android_hardware_usb_1_2_service_qti_rc \
     vendor_etc_init_android_hardware_wifi_supplicant_service_rc \
     vendor_etc_init_android_hardware_wifi_1_0_service_rc \
+    vendor_etc_init_audiohalservice_qti_rc \
     vendor_etc_init_cnd_rc \
     vendor_etc_init_com_qualcomm_qti_wifidisplayhal_1_0_service_rc \
     vendor_etc_init_dataadpl_rc \
@@ -1041,11 +1046,15 @@ PRODUCT_PACKAGES += \
     vendor_etc_vintf_manifest_android_hardware_thermal_2_0_service_qti_xml \
     vendor_etc_vintf_manifest_android_hardware_usb_1_2_service_xml \
     vendor_etc_vintf_manifest_android_hardware_wifi_1_0_service_xml \
+    vendor_etc_vintf_manifest_audioeffectservice_qti_xml \
     vendor_etc_vintf_manifest_c2_manifest_vendor_xml \
     vendor_etc_vintf_manifest_c2_manifest_vendor_audio_xml \
     vendor_etc_vintf_manifest_dataconnection_saidl_xml \
     vendor_etc_vintf_manifest_manifest_android_hardware_drm_1_4_service_clearkey_xml \
     vendor_etc_vintf_manifest_manifest_android_hardware_drm_1_4_service_widevine_xml \
+    vendor_etc_vintf_manifest_manifest_audio_qti_services_xml \
+    vendor_etc_vintf_manifest_manifest_audiocorehal_default_xml \
+    vendor_etc_vintf_manifest_manifest_btaudiocoreservices_qti_xml \
     vendor_etc_vintf_manifest_manifest_non_qmaa_xml \
     vendor_etc_vintf_manifest_manifest_non_qmaa_extn_xml \
     vendor_etc_vintf_manifest_manifest_vendor_xiaomi_hardware_cld_xml \
@@ -1057,6 +1066,7 @@ PRODUCT_PACKAGES += \
     vendor_etc_vintf_manifest_manifest_vendor_xiaomi_hardware_vsimapp_xml \
     vendor_etc_vintf_manifest_mi_misight_xml \
     vendor_etc_vintf_manifest_qtiradio_saidl_xml \
+    vendor_etc_vintf_manifest_soundtrigger_qti_xml \
     vendor_etc_vintf_manifest_vendor_qti_diag_hal_service_xml \
     vendor_etc_vintf_manifest_vendor_qti_gnss_service_xml \
     vendor_etc_vintf_manifest_vendor_qti_hardware_display_allocator_service_xml \
@@ -2642,6 +2652,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libhdr_stub_so \
     vendor_lib64_libhdr_tm_so \
     vendor_lib64_libhdrmode_so \
+    vendor_lib64_libhfp_pal_so \
     vendor_lib64_libhistogram_so \
     vendor_lib64_libhistprocess_so \
     vendor_lib64_libhme_so \
@@ -2668,6 +2679,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_liblearningmodule_so \
     vendor_lib64_liblightninglaunches_so \
     vendor_lib64_liblistensoundmodel2vendor_so \
+    vendor_lib64_liblistensoundmodelaidl_so \
     vendor_lib64_libllvm_glnext_so \
     vendor_lib64_libllvm_qcom_so \
     vendor_lib64_libllvm_qgl_so \
@@ -3070,6 +3082,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_hardware_AGMIPC_1_0_so \
     vendor_lib64_vendor_qti_hardware_ListenSoundModel_1_0_impl_so \
     vendor_lib64_vendor_qti_hardware_ListenSoundModel_1_0_so \
+    vendor_lib64_vendor_qti_hardware_ListenSoundModelAidl_V1_ndk_so \
     vendor_lib64_vendor_qti_hardware_agm_V1_ndk_so \
     vendor_lib64_vendor_qti_hardware_alarm_1_0_so \
     vendor_lib64_vendor_qti_hardware_automotive_vehicle_1_0_so \
@@ -3122,6 +3135,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_hardware_limits_1_0_so \
     vendor_lib64_vendor_qti_hardware_limits_1_1_so \
     vendor_lib64_vendor_qti_hardware_mwqemadapter_1_0_so \
+    vendor_lib64_vendor_qti_hardware_pal_V1_ndk_so \
     vendor_lib64_vendor_qti_hardware_pal_1_0_impl_so \
     vendor_lib64_vendor_qti_hardware_pal_1_0_so \
     vendor_lib64_vendor_qti_hardware_power_powermodule_1_0_so \
@@ -3394,6 +3408,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_libaudiocorehal_qti_so \
     vendor_lib64_hw_libaudioeffecthal_qti_so \
     vendor_lib64_hw_libqtigatekeeper_so \
+    vendor_lib64_hw_libsoundtriggerhal_qti_so \
     vendor_lib64_hw_mapper_qti_so \
     vendor_lib64_hw_sound_trigger_primary_parrot_so \
     vendor_lib64_hw_vendor_qti_esepowermanager_1_1_impl_so \

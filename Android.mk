@@ -2606,17 +2606,6 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_bin_hw_android_hardware_audio_service_64
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/bin/hw/android.hardware.audio.service_64
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/bin/hw
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := android.hardware.audio.service_64
-LOCAL_MODULE_CLASS := EXECUTABLES
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_bin_hw_android_hardware_biometrics_face_1_0_service_face
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/bin/hw/android.hardware.biometrics.face@1.0-service.face
@@ -4432,6 +4421,17 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_stub_audio_policy_configuration_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/stub_audio_policy_configuration.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := stub_audio_policy_configuration.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_etc_telephony_packages_xml
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/etc/telephony_packages.xml
@@ -5598,6 +5598,28 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_audio_audio_module_config_primary_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/audio/audio_module_config_primary.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/audio
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := audio_module_config_primary.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_audio_vendor_audio_interfaces_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/audio/vendor_audio_interfaces.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/audio
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := vendor_audio_interfaces.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_etc_audio_sku_parrot_audio_effects_conf
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/etc/audio/sku_parrot/audio_effects.conf
@@ -5741,23 +5763,34 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_etc_audio_sku_ravelin_audio_effects_conf
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/etc/audio/sku_ravelin/audio_effects.conf
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/audio/sku_ravelin
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := audio_effects.conf
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_etc_audio_sku_ravelin_audio_effects_xml
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/etc/audio/sku_ravelin/audio_effects.xml
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/audio/sku_ravelin
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := audio_effects.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_audio_sku_ravelin_audio_effects_config_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/audio/sku_ravelin/audio_effects_config.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/audio/sku_ravelin
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := audio_effects_config.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_audio_sku_ravelin_audio_effects_config_stub_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/audio/sku_ravelin/audio_effects_config_stub.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/audio/sku_ravelin
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := audio_effects_config_stub.xml
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -5785,6 +5818,17 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_audio_sku_ravelin_mixer_paths_ravelin_idp_wsahac_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/audio/sku_ravelin/mixer_paths_ravelin_idp_wsahac.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/audio/sku_ravelin
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := mixer_paths_ravelin_idp_wsahac.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_etc_audio_sku_ravelin_mixer_paths_ravelin_qrd_xml
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/etc/audio/sku_ravelin/mixer_paths_ravelin_qrd.xml
@@ -5802,6 +5846,17 @@ LOCAL_SRC_FILES := proprietary/vendor/etc/audio/sku_ravelin/resourcemanager_rave
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/audio/sku_ravelin
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := resourcemanager_ravelin_idp.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_audio_sku_ravelin_resourcemanager_ravelin_idp_wsahac_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/audio/sku_ravelin/resourcemanager_ravelin_idp_wsahac.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/audio/sku_ravelin
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := resourcemanager_ravelin_idp_wsahac.xml
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -7061,17 +7116,6 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_etc_init_android_hardware_audio_service_64_rc
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/etc/init/android.hardware.audio.service_64.rc
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/init
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := android.hardware.audio.service_64.rc
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_etc_init_android_hardware_biometrics_face_1_0_service_face_rc
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/etc/init/android.hardware.biometrics.face@1.0-service.face.rc
@@ -7232,6 +7276,17 @@ LOCAL_SRC_FILES := proprietary/vendor/etc/init/android.hardware.wifi@1.0-service
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/init
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := android.hardware.wifi@1.0-service.rc
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_init_audiohalservice_qti_rc
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/init/audiohalservice_qti.rc
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/init
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := audiohalservice_qti.rc
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -11428,6 +11483,17 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_vintf_manifest_audioeffectservice_qti_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/audioeffectservice_qti.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/vintf/manifest
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := audioeffectservice_qti.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_etc_vintf_manifest_c2_manifest_vendor_xml
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/c2_manifest_vendor.xml
@@ -11478,6 +11544,39 @@ LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/manifest_android.hardwa
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/vintf/manifest
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := manifest_android.hardware.drm@1.4-service.widevine.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_vintf_manifest_manifest_audio_qti_services_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/manifest_audio_qti_services.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/vintf/manifest
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := manifest_audio_qti_services.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_vintf_manifest_manifest_audiocorehal_default_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/manifest_audiocorehal_default.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/vintf/manifest
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := manifest_audiocorehal_default.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_vintf_manifest_manifest_btaudiocoreservices_qti_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/manifest_btaudiocoreservices_qti.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/vintf/manifest
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := manifest_btaudiocoreservices_qti.xml
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -11599,6 +11698,17 @@ LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/qtiradio-saidl.xml
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/vintf/manifest
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := qtiradio-saidl.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_vintf_manifest_soundtrigger_qti_xml
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/vintf/manifest/soundtrigger.qti.xml
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/vintf/manifest
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := soundtrigger.qti.xml
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -30414,6 +30524,18 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_lib64_libhfp_pal_so
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/lib64/libhfp_pal.so
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := libhfp_pal
+LOCAL_MODULE_SUFFIX := .so
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_lib64_libhistogram_so
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/lib64/libhistogram.so
@@ -30720,6 +30842,18 @@ LOCAL_SRC_FILES := proprietary/vendor/lib64/liblistensoundmodel2vendor.so
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := liblistensoundmodel2vendor
+LOCAL_MODULE_SUFFIX := .so
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_lib64_liblistensoundmodelaidl_so
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/lib64/liblistensoundmodelaidl.so
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := liblistensoundmodelaidl
 LOCAL_MODULE_SUFFIX := .so
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 LOCAL_CHECK_ELF_FILES := false
@@ -35550,6 +35684,18 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_ListenSoundModelAidl_V1_ndk_so
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.ListenSoundModelAidl-V1-ndk.so
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := vendor.qti.hardware.ListenSoundModelAidl-V1-ndk
+LOCAL_MODULE_SUFFIX := .so
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_agm_V1_ndk_so
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.agm-V1-ndk.so
@@ -36168,6 +36314,18 @@ LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.mwqemadapter@1.0
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := vendor.qti.hardware.mwqemadapter@1.0
+LOCAL_MODULE_SUFFIX := .so
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_pal_V1_ndk_so
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.pal-V1-ndk.so
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := vendor.qti.hardware.pal-V1-ndk
 LOCAL_MODULE_SUFFIX := .so
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 LOCAL_CHECK_ELF_FILES := false
@@ -39404,6 +39562,18 @@ LOCAL_SRC_FILES := proprietary/vendor/lib64/hw/libqtigatekeeper.so
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64/hw
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := libqtigatekeeper
+LOCAL_MODULE_SUFFIX := .so
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_lib64_hw_libsoundtriggerhal_qti_so
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/lib64/hw/libsoundtriggerhal.qti.so
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64/hw
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := libsoundtriggerhal.qti
 LOCAL_MODULE_SUFFIX := .so
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 LOCAL_CHECK_ELF_FILES := false
