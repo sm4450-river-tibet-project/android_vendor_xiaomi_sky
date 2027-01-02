@@ -2566,6 +2566,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libcneapiclient_so \
     vendor_lib64_libcneoplookup_so \
     vendor_lib64_libcneqmiutils_so \
+    vendor_lib64_libcolor_default_so \
     vendor_lib64_libcolortempmode_so \
     vendor_lib64_libcom_qti_chinodeutils_so \
     vendor_lib64_libcom_xiaomi_metadatautils_so \
