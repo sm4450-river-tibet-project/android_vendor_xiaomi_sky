@@ -2738,17 +2738,6 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_bin_hw_android_hardware_power_service
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/bin/hw/android.hardware.power-service
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/bin/hw
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := android.hardware.power-service
-LOCAL_MODULE_CLASS := EXECUTABLES
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_bin_hw_android_hardware_security_keymint_service_qti
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/bin/hw/android.hardware.security.keymint-service-qti
@@ -7177,17 +7166,6 @@ LOCAL_SRC_FILES := proprietary/vendor/etc/init/android.hardware.media.omx@1.0-se
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/init
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := android.hardware.media.omx@1.0-service.rc
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_etc_init_android_hardware_power_service_rc
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/etc/init/android.hardware.power-service.rc
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/init
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := android.hardware.power-service.rc
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)

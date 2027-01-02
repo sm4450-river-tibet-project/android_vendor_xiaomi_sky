@@ -251,7 +251,6 @@ PRODUCT_PACKAGES += \
     vendor_bin_hw_android_hardware_gnss_aidl_service_qti \
     vendor_bin_hw_android_hardware_ir_1_0_service \
     vendor_bin_hw_android_hardware_media_omx_1_0_service \
-    vendor_bin_hw_android_hardware_power_service \
     vendor_bin_hw_android_hardware_security_keymint_service_qti \
     vendor_bin_hw_android_hardware_thermal_2_0_service_qti_v2 \
     vendor_bin_hw_android_hardware_usb_gadget_1_1_service_qti \
@@ -655,7 +654,6 @@ PRODUCT_PACKAGES += \
     vendor_etc_init_android_hardware_gatekeeper_service_qti_rc \
     vendor_etc_init_android_hardware_gnss_aidl_service_qti_rc \
     vendor_etc_init_android_hardware_media_omx_1_0_service_rc \
-    vendor_etc_init_android_hardware_power_service_rc \
     vendor_etc_init_android_hardware_security_keymint_service_qti_rc \
     vendor_etc_init_android_hardware_thermal_2_0_service_qti_v2_rc \
     vendor_etc_init_android_hardware_usb_gadget_1_1_service_qti_rc \
