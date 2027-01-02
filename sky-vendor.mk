@@ -300,6 +300,8 @@ PRODUCT_PACKAGES += \
     vendor_bin_hw_vendor_xiaomi_hardware_touchfeature_1_0_service \
     vendor_bin_hw_vendor_xiaomi_sensor_citsensorservice_2_0_service \
     vendor_bin_qmi_framework_tests_qmi_test_mt_client_init_instance \
+    vendor_bt_firmware_mountpoint_placeholder \
+    vendor_dsp_mountpoint_placeholder \
     vendor_etc_1_SN1X0_SPC_txt \
     vendor_etc_IPACM_Filter_cfg_xml \
     vendor_etc_IPACM_cfg_xml \
@@ -1229,6 +1231,7 @@ PRODUCT_PACKAGES += \
     vendor_firmware_vpu20_4v_mbn \
     vendor_firmware_vpu20_4v_mdt \
     vendor_firmware_vpu20_4v_unsigned_mbn \
+    vendor_firmware_mnt_mountpoint_placeholder \
     vendor_framework_com_fingerprints_extension_jar \
     vendor_framework_com_fingerprints_fpmmi_jar \
     vendor_gpu_kbc_sequence_manifest_bin \

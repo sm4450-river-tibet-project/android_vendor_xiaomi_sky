@@ -1,0 +1,1 @@
+Placeholder: /vendor/firmware_mnt is an fstab mountpoint; the directory must exist in the read-only vendor image.

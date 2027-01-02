@@ -3277,6 +3277,28 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_bt_firmware_mountpoint_placeholder
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/bt_firmware/mountpoint_placeholder
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/bt_firmware
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := mountpoint_placeholder
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_dsp_mountpoint_placeholder
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/dsp/mountpoint_placeholder
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/dsp
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := mountpoint_placeholder
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_etc_1_SN1X0_SPC_txt
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/etc/1-SN1X0_SPC.txt
@@ -13491,6 +13513,17 @@ LOCAL_SRC_FILES := proprietary/vendor/firmware/vpu20_4v_unsigned.mbn
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/firmware
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := vpu20_4v_unsigned.mbn
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_firmware_mnt_mountpoint_placeholder
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/firmware_mnt/mountpoint_placeholder
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/firmware_mnt
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := mountpoint_placeholder
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
