@@ -3451,11 +3451,7 @@ PRODUCT_PACKAGES += \
     vendor_overlay_FrameworksResTarget_Vendor_apk \
     vendor_overlay_WifiResTarget_Vendor_apk \
     vendor_rfs_rfs_symlinks \
-    vendor_dlkm_lib_modules_adsp_loader_dlkm_ko \
     vendor_dlkm_lib_modules_altmode_glink_ko \
-    vendor_dlkm_lib_modules_audio_pkt_dlkm_ko \
-    vendor_dlkm_lib_modules_audio_prm_dlkm_ko \
-    vendor_dlkm_lib_modules_audpkt_ion_dlkm_ko \
     vendor_dlkm_lib_modules_aw87xxx_dlkm_ko \
     vendor_dlkm_lib_modules_bam_dma_ko \
     vendor_dlkm_lib_modules_bcl_soc_ko \
@@ -3517,14 +3513,12 @@ PRODUCT_PACKAGES += \
     vendor_dlkm_lib_modules_glink_pkt_ko \
     vendor_dlkm_lib_modules_glink_probe_ko \
     vendor_dlkm_lib_modules_gpi_ko \
-    vendor_dlkm_lib_modules_gpr_dlkm_ko \
     vendor_dlkm_lib_modules_gpucc_parrot_ko \
     vendor_dlkm_lib_modules_gpucc_ravelin_ko \
     vendor_dlkm_lib_modules_gsim_ko \
     vendor_dlkm_lib_modules_guestvm_loader_ko \
     vendor_dlkm_lib_modules_hardware_info_ko \
     vendor_dlkm_lib_modules_hdcp_ko \
-    vendor_dlkm_lib_modules_hdmi_dlkm_ko \
     vendor_dlkm_lib_modules_heap_mem_ext_v01_ko \
     vendor_dlkm_lib_modules_hung_task_enh_ko \
     vendor_dlkm_lib_modules_hvc_gunyah_ko \
@@ -3543,17 +3537,9 @@ PRODUCT_PACKAGES += \
     vendor_dlkm_lib_modules_leds_qpnp_flash_v2_ko \
     vendor_dlkm_lib_modules_leds_qpnp_vibrator_ldo_ko \
     vendor_dlkm_lib_modules_leds_qti_tri_led_ko \
-    vendor_dlkm_lib_modules_lpass_cdc_dlkm_ko \
-    vendor_dlkm_lib_modules_lpass_cdc_rx_macro_dlkm_ko \
-    vendor_dlkm_lib_modules_lpass_cdc_tx_macro_dlkm_ko \
-    vendor_dlkm_lib_modules_lpass_cdc_va_macro_dlkm_ko \
-    vendor_dlkm_lib_modules_lpass_cdc_wsa2_macro_dlkm_ko \
-    vendor_dlkm_lib_modules_lpass_cdc_wsa_macro_dlkm_ko \
     vendor_dlkm_lib_modules_lvstest_ko \
     vendor_dlkm_lib_modules_lzo_rle_ko \
     vendor_dlkm_lib_modules_lzo_ko \
-    vendor_dlkm_lib_modules_machine_dlkm_ko \
-    vendor_dlkm_lib_modules_mbhc_dlkm_ko \
     vendor_dlkm_lib_modules_mdt_loader_ko \
     vendor_dlkm_lib_modules_memlat_ko \
     vendor_dlkm_lib_modules_mhi_ko \
@@ -3606,7 +3592,6 @@ PRODUCT_PACKAGES += \
     vendor_dlkm_lib_modules_phy_qcom_ufs_qmp_v4_waipio_ko \
     vendor_dlkm_lib_modules_pinctrl_spmi_gpio_ko \
     vendor_dlkm_lib_modules_pinctrl_spmi_mpp_ko \
-    vendor_dlkm_lib_modules_pinctrl_lpi_dlkm_ko \
     vendor_dlkm_lib_modules_plh_scmi_ko \
     vendor_dlkm_lib_modules_plh_vendor_ko \
     vendor_dlkm_lib_modules_pm8941_pwrkey_ko \
@@ -3616,9 +3601,6 @@ PRODUCT_PACKAGES += \
     vendor_dlkm_lib_modules_pmu_vendor_ko \
     vendor_dlkm_lib_modules_policy_engine_ko \
     vendor_dlkm_lib_modules_pwm_qti_lpg_ko \
-    vendor_dlkm_lib_modules_q6_dlkm_ko \
-    vendor_dlkm_lib_modules_q6_notifier_dlkm_ko \
-    vendor_dlkm_lib_modules_q6_pdr_dlkm_ko \
     vendor_dlkm_lib_modules_qca_cld3_adrastea_ko \
     vendor_dlkm_lib_modules_qca_cld3_qca6490_ko \
     vendor_dlkm_lib_modules_qca_cld3_qca6750_ko \
@@ -3695,9 +3677,7 @@ PRODUCT_PACKAGES += \
     vendor_dlkm_lib_modules_smp2p_ko \
     vendor_dlkm_lib_modules_smp2p_sleepstate_ko \
     vendor_dlkm_lib_modules_snd_usb_audio_qmi_ko \
-    vendor_dlkm_lib_modules_snd_event_dlkm_ko \
     vendor_dlkm_lib_modules_soc_sleep_stats_ko \
-    vendor_dlkm_lib_modules_spf_core_dlkm_ko \
     vendor_dlkm_lib_modules_spi_msm_geni_ko \
     vendor_dlkm_lib_modules_spmi_glink_debug_ko \
     vendor_dlkm_lib_modules_spmi_pmic_arb_debug_ko \
@@ -3707,12 +3687,7 @@ PRODUCT_PACKAGES += \
     vendor_dlkm_lib_modules_stm_ftrace_ko \
     vendor_dlkm_lib_modules_stm_p_basic_ko \
     vendor_dlkm_lib_modules_stm_p_ost_ko \
-    vendor_dlkm_lib_modules_stub_dlkm_ko \
     vendor_dlkm_lib_modules_subsystem_sleep_stats_ko \
-    vendor_dlkm_lib_modules_swr_ctrl_dlkm_ko \
-    vendor_dlkm_lib_modules_swr_dlkm_ko \
-    vendor_dlkm_lib_modules_swr_dmic_dlkm_ko \
-    vendor_dlkm_lib_modules_swr_haptics_dlkm_ko \
     vendor_dlkm_lib_modules_synx_driver_ko \
     vendor_dlkm_lib_modules_sys_pm_vx_ko \
     vendor_dlkm_lib_modules_sysmon_subsystem_stats_ko \
@@ -3725,15 +3700,7 @@ PRODUCT_PACKAGES += \
     vendor_dlkm_lib_modules_usb_f_gsi_ko \
     vendor_dlkm_lib_modules_usb_f_qdss_ko \
     vendor_dlkm_lib_modules_videocc_parrot_ko \
-    vendor_dlkm_lib_modules_wcd937x_dlkm_ko \
-    vendor_dlkm_lib_modules_wcd937x_slave_dlkm_ko \
-    vendor_dlkm_lib_modules_wcd938x_dlkm_ko \
-    vendor_dlkm_lib_modules_wcd938x_slave_dlkm_ko \
-    vendor_dlkm_lib_modules_wcd9xxx_dlkm_ko \
-    vendor_dlkm_lib_modules_wcd_core_dlkm_ko \
     vendor_dlkm_lib_modules_wlan_firmware_service_ko \
-    vendor_dlkm_lib_modules_wsa881x_dlkm_ko \
-    vendor_dlkm_lib_modules_wsa883x_dlkm_ko \
     vendor_dlkm_lib_modules_xiaomi_headset_touch_notifier_ko \
     vendor_dlkm_lib_modules_xiaomi_panel_notifier_ko \
     vendor_dlkm_lib_modules_xiaomi_touch_ko \

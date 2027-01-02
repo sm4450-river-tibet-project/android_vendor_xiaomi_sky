@@ -40086,56 +40086,12 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_adsp_loader_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/adsp_loader_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := adsp_loader_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_dlkm_lib_modules_altmode_glink_ko
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/altmode-glink.ko
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := altmode-glink.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_audio_pkt_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/audio_pkt_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := audio_pkt_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_audio_prm_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/audio_prm_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := audio_prm_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_audpkt_ion_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/audpkt_ion_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := audpkt_ion_dlkm.ko
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -40812,17 +40768,6 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_gpr_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/gpr_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := gpr_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_dlkm_lib_modules_gpucc_parrot_ko
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/gpucc-parrot.ko
@@ -40884,17 +40829,6 @@ LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/hdcp.ko
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := hdcp.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_hdmi_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/hdmi_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := hdmi_dlkm.ko
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -41098,72 +41032,6 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_lpass_cdc_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/lpass_cdc_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := lpass_cdc_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_lpass_cdc_rx_macro_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/lpass_cdc_rx_macro_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := lpass_cdc_rx_macro_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_lpass_cdc_tx_macro_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/lpass_cdc_tx_macro_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := lpass_cdc_tx_macro_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_lpass_cdc_va_macro_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/lpass_cdc_va_macro_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := lpass_cdc_va_macro_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_lpass_cdc_wsa2_macro_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/lpass_cdc_wsa2_macro_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := lpass_cdc_wsa2_macro_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_lpass_cdc_wsa_macro_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/lpass_cdc_wsa_macro_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := lpass_cdc_wsa_macro_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_dlkm_lib_modules_lvstest_ko
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/lvstest.ko
@@ -41192,28 +41060,6 @@ LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/lzo.ko
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := lzo.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_machine_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/machine_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := machine_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_mbhc_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/mbhc_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := mbhc_dlkm.ko
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -41791,17 +41637,6 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_pinctrl_lpi_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/pinctrl_lpi_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := pinctrl_lpi_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_dlkm_lib_modules_plh_scmi_ko
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/plh_scmi.ko
@@ -41896,39 +41731,6 @@ LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/pwm-qti-lpg.ko
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := pwm-qti-lpg.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_q6_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/q6_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := q6_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_q6_notifier_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/q6_notifier_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := q6_notifier_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_q6_pdr_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/q6_pdr_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := q6_pdr_dlkm.ko
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -42770,34 +42572,12 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_snd_event_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/snd_event_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := snd_event_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_dlkm_lib_modules_soc_sleep_stats_ko
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/soc_sleep_stats.ko
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := soc_sleep_stats.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_spf_core_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/spf_core_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := spf_core_dlkm.ko
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -42902,67 +42682,12 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_stub_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/stub_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := stub_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_dlkm_lib_modules_subsystem_sleep_stats_ko
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/subsystem_sleep_stats.ko
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := subsystem_sleep_stats.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_swr_ctrl_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/swr_ctrl_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := swr_ctrl_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_swr_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/swr_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := swr_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_swr_dmic_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/swr_dmic_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := swr_dmic_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_swr_haptics_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/swr_haptics_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := swr_haptics_dlkm.ko
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
@@ -43100,100 +42825,12 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_wcd937x_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/wcd937x_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := wcd937x_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_wcd937x_slave_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/wcd937x_slave_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := wcd937x_slave_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_wcd938x_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/wcd938x_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := wcd938x_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_wcd938x_slave_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/wcd938x_slave_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := wcd938x_slave_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_wcd9xxx_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/wcd9xxx_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := wcd9xxx_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_wcd_core_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/wcd_core_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := wcd_core_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_dlkm_lib_modules_wlan_firmware_service_ko
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/wlan_firmware_service.ko
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := wlan_firmware_service.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_wsa881x_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/wsa881x_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := wsa881x_dlkm.ko
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_dlkm_lib_modules_wsa883x_dlkm_ko
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor_dlkm/lib/modules/wsa883x_dlkm.ko
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_DLKM)/lib/modules
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := wsa883x_dlkm.ko
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
