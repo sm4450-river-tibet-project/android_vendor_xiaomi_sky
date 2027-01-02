@@ -2642,6 +2642,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libhme_so \
     vendor_lib64_libidl_so \
     vendor_lib64_libimp_so \
+    vendor_lib64_libintervmipc_so \
     vendor_lib64_libipanat_so \
     vendor_lib64_libipebpsstriping_so \
     vendor_lib64_libipebpsstriping170_so \
@@ -2966,6 +2967,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libvideooptfeature_so \
     vendor_lib64_libvideotxr_so \
     vendor_lib64_libvideoutils_so \
+    vendor_lib64_libvmfilexfer_so \
     vendor_lib64_libwapi_cert_so \
     vendor_lib64_libwfdcodecv4l2_proprietary_so \
     vendor_lib64_libwfdcommonutils_proprietary_so \
