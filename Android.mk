@@ -6665,6 +6665,72 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_display_camera_alignments_json
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/display/camera_alignments.json
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/display
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := camera_alignments.json
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_display_cpu_alignments_json
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/display/cpu_alignments.json
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/display
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := cpu_alignments.json
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_display_default_alignments_json
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/display/default_alignments.json
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/display
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := default_alignments.json
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_display_display_alignments_json
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/display/display_alignments.json
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/display
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := display_alignments.json
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_display_formats_json
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/display/formats.json
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/display
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := formats.json
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_display_graphics_alignments_json
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/display/graphics_alignments.json
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/display
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := graphics_alignments.json
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_etc_display_qdcm_calib_data_Sharp_2k_cmd_mode_qsync_dsi_panel_json
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/etc/display/qdcm_calib_data_Sharp_2k_cmd_mode_qsync_dsi_panel.json
@@ -6902,6 +6968,28 @@ LOCAL_SRC_FILES := proprietary/vendor/etc/display/thermallevel_to_fps.xml
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/display
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := thermallevel_to_fps.xml
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_display_ubwc_alignments_json
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/display/ubwc_alignments.json
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/display
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := ubwc_alignments.json
+LOCAL_MODULE_CLASS := ETC
+LOCAL_CHECK_ELF_FILES := false
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := vendor_etc_display_video_alignments_json
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_SRC_FILES := proprietary/vendor/etc/display/video_alignments.json
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/display
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_STEM := video_alignments.json
 LOCAL_MODULE_CLASS := ETC
 LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)

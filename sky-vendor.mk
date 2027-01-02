@@ -608,6 +608,12 @@ PRODUCT_PACKAGES += \
     vendor_etc_display_DPU8_xml \
     vendor_etc_display_DPU9_xml \
     vendor_etc_display_advanced_sf_offsets_xml \
+    vendor_etc_display_camera_alignments_json \
+    vendor_etc_display_cpu_alignments_json \
+    vendor_etc_display_default_alignments_json \
+    vendor_etc_display_display_alignments_json \
+    vendor_etc_display_formats_json \
+    vendor_etc_display_graphics_alignments_json \
     vendor_etc_display_qdcm_calib_data_Sharp_2k_cmd_mode_qsync_dsi_panel_json \
     vendor_etc_display_qdcm_calib_data_Sharp_2k_video_mode_qsync_dsi_panel_json \
     vendor_etc_display_qdcm_calib_data_Sharp_4k_cmd_mode_dsc_dsi_panel_json \
@@ -630,6 +636,8 @@ PRODUCT_PACKAGES += \
     vendor_etc_display_qdcm_calib_data_xiaomi_m19_42_03_0b_fhd_dsc_video_dsi_panel_json \
     vendor_etc_display_qdcm_calib_data_xiaomi_m19_42_03_0c_fhd_dsc_video_dsi_panel_json \
     vendor_etc_display_thermallevel_to_fps_xml \
+    vendor_etc_display_ubwc_alignments_json \
+    vendor_etc_display_video_alignments_json \
     vendor_etc_dpm_vndr_vendor_dpm_conf \
     vendor_etc_felica_common_cfg \
     vendor_etc_felica_mfm_cfg \
