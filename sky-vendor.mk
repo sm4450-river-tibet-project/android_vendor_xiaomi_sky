@@ -3103,6 +3103,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_hardware_display_config_V7_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_display_demura_V1_ndk_so \
     vendor_lib64_vendor_qti_hardware_display_postproc_V1_ndk_so \
+    vendor_lib64_vendor_qti_hardware_display_snapalloc_impl_so \
     vendor_lib64_vendor_qti_hardware_dpmservice_1_0_so \
     vendor_lib64_vendor_qti_hardware_dpmservice_1_1_so \
     vendor_lib64_vendor_qti_hardware_dsp_V1_ndk_so \
