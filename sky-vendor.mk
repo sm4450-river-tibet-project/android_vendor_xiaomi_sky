@@ -3097,18 +3097,13 @@ PRODUCT_PACKAGES += \
     vendor_lib64_vendor_qti_hardware_data_lce_1_0_so \
     vendor_lib64_vendor_qti_hardware_data_qmi_1_0_so \
     vendor_lib64_vendor_qti_hardware_data_qmiaidlservice_V1_ndk_so \
-    vendor_lib64_vendor_qti_hardware_display_color_V1_ndk_so \
-    vendor_lib64_vendor_qti_hardware_display_composer3_V1_ndk_so \
     vendor_lib64_vendor_qti_hardware_display_config_V1_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_display_config_V2_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_display_config_V3_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_display_config_V4_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_display_config_V5_ndk_platform_so \
     vendor_lib64_vendor_qti_hardware_display_config_V6_ndk_platform_so \
-    vendor_lib64_vendor_qti_hardware_display_config_V7_ndk_so \
     vendor_lib64_vendor_qti_hardware_display_config_V7_ndk_platform_so \
-    vendor_lib64_vendor_qti_hardware_display_demura_V1_ndk_so \
-    vendor_lib64_vendor_qti_hardware_display_postproc_V1_ndk_so \
     vendor_lib64_vendor_qti_hardware_display_snapalloc_impl_so \
     vendor_lib64_vendor_qti_hardware_dpmservice_1_0_so \
     vendor_lib64_vendor_qti_hardware_dpmservice_1_1_so \

@@ -35874,30 +35874,6 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_display_color_V1_ndk_so
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.display.color-V1-ndk.so
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := vendor.qti.hardware.display.color-V1-ndk
-LOCAL_MODULE_SUFFIX := .so
-LOCAL_MODULE_CLASS := SHARED_LIBRARIES
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_display_composer3_V1_ndk_so
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.display.composer3-V1-ndk.so
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := vendor.qti.hardware.display.composer3-V1-ndk
-LOCAL_MODULE_SUFFIX := .so
-LOCAL_MODULE_CLASS := SHARED_LIBRARIES
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_display_config_V1_ndk_platform_so
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.display.config-V1-ndk_platform.so
@@ -35970,48 +35946,12 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_display_config_V7_ndk_so
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.display.config-V7-ndk.so
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := vendor.qti.hardware.display.config-V7-ndk
-LOCAL_MODULE_SUFFIX := .so
-LOCAL_MODULE_CLASS := SHARED_LIBRARIES
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_display_config_V7_ndk_platform_so
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.display.config-V7-ndk_platform.so
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_STEM := vendor.qti.hardware.display.config-V7-ndk_platform
-LOCAL_MODULE_SUFFIX := .so
-LOCAL_MODULE_CLASS := SHARED_LIBRARIES
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_display_demura_V1_ndk_so
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.display.demura-V1-ndk.so
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := vendor.qti.hardware.display.demura-V1-ndk
-LOCAL_MODULE_SUFFIX := .so
-LOCAL_MODULE_CLASS := SHARED_LIBRARIES
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_lib64_vendor_qti_hardware_display_postproc_V1_ndk_so
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/lib64/vendor.qti.hardware.display.postproc-V1-ndk.so
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib64
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := vendor.qti.hardware.display.postproc-V1-ndk
 LOCAL_MODULE_SUFFIX := .so
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 LOCAL_CHECK_ELF_FILES := false
