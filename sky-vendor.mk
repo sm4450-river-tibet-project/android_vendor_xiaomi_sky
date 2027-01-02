@@ -406,7 +406,6 @@ PRODUCT_PACKAGES += \
     vendor_etc_sn100u_pnx_ndi_pnscr \
     vendor_etc_sn100u_pnx_pcv_pnscr \
     vendor_etc_sn100u_pnx_sst_pnscr \
-    vendor_etc_snapdragon_color_libs_config_xml \
     vendor_etc_telephony_packages_xml \
     vendor_etc_thermal_camera_global_conf \
     vendor_etc_thermal_camera_india_conf \

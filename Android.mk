@@ -4443,17 +4443,6 @@ LOCAL_CHECK_ELF_FILES := false
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := vendor_etc_snapdragon_color_libs_config_xml
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_SRC_FILES := proprietary/vendor/etc/snapdragon_color_libs_config.xml
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_STEM := snapdragon_color_libs_config.xml
-LOCAL_MODULE_CLASS := ETC
-LOCAL_CHECK_ELF_FILES := false
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := vendor_etc_telephony_packages_xml
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_SRC_FILES := proprietary/vendor/etc/telephony_packages.xml
